@@ -2,6 +2,15 @@ Code Style based on `eslint-config-airbnb`.
 
 [Airbnb React/JSX Style Guide](https://github.com/airbnb/javascript/blob/master/react/README.md#class-vs-reactcreateclass-vs-stateless)
 
+> ### Why you’ll need Linting and Formatting?
+> - Clean code
+> - Easily find errors, typos, syntax errors
+> - Follow the best practices
+> - Warning on using deprecated/harmful methods
+> - Have a consistent style in code across the team
+> - Avoid committing ‘harmful’ code like console.log
+> - Make PR awesome, less headache for reviewers!
+
 #### Use Functional Component, if you don't use `state` or `LifeCycle API`.
 
 ```javascript
