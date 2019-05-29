@@ -3,9 +3,9 @@
 ### Add dependencies
 
 ```bash
-npm install -D jest enzyme enzyme-adapter-react-16
+npm install -D jest react-testing-library
 # or
-yarn add -D jest enzyme enzyme-adapter-react-16
+yarn add -D jest react-testing-library
 ```
 
 ### Add a npm script
@@ -14,6 +14,7 @@ yarn add -D jest enzyme enzyme-adapter-react-16
 {
   "scripts": {
     "test": "jest --config jest.config.js",
+    "test:watch": "$npm_execpath test --watch",
     "test:coverage": "$npm_execpath test --coverage --colors"
   }
 }
@@ -28,6 +29,7 @@ module.exports = {
   // Automatically clear mock calls and instances between every test
   clearMocks: true,
   setupFiles: ['<rootDir>/tests/unit/testSetup.js'],
+  setupFilesAfterEnv: ['react-testing-library/cleanup-after-each'],
   // collectCoverageFrom: ['src/**/*.{js,jsx}'],
   // moduleDirectories: ['src', 'node_modules'],
   moduleNameMapper: {
@@ -52,6 +54,7 @@ module.exports = {
     afterEach: true,
     describe: true,
     it: true,
+    test: true,
   },
 };
 
