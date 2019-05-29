@@ -70,6 +70,14 @@ npm run test
 yarn test
 ```
 
+### Run tests with watch
+
+```bash
+npm run test:watch
+# or
+yarn test:watch
+```
+
 ### Run only the tests that were specified with a pattern or filename
 
 ```bash
