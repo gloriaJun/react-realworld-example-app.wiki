@@ -44,20 +44,10 @@ module.exports = {
 ### Set EsLint Configuration
 
 ```javascript
-// .eslintrc.js
-module.exports = {
+env: {
   // ...SKIP...
-  globals: {
-    jest: true,
-    expect: true,
-    beforeEach: true,
-    afterEach: true,
-    describe: true,
-    it: true,
-    test: true,
-  },
-};
-
+  jest: true, // added
+},
 ```
 
 ## Running tests from npm script
